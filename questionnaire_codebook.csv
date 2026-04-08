@@ -1,0 +1,6 @@
+variable_name,label,type,allowed_values,description,example
+participant_id,De-identified participant identifier,string,"P1, P2, ...",An anonymized participant code used to distinguish repeated observations across questionnaire items and time points.,P1
+sex,Participant sex,categorical,1 = Male; 2 = Female,Sex code for each participant.,1
+question_item,Questionnaire item code,categorical,1 = Unpleasant-Pleasant; 2 = Drowsy-Alert,Code for the semantic differential questionnaire item.,1
+time_point,Measurement time point,categorical,1 = Tb; 2 = Ts; 3 = T5; 4 = T10; 5 = T15,Repeated measurement occasion during the experiment.,3
+score,Questionnaire response score,integer,-5 to 5,"Observed questionnaire response on an 11-point bipolar scale ranging from -5 to 5 for the corresponding participant, item, and time point.",2

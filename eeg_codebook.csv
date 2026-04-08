@@ -1,0 +1,8 @@
+variable_name,label,type,allowed_values,description,example
+participant_id,De-identified participant identifier,string,"P1, P2, ...","An anonymized participant code used to distinguish repeated EEG observations across channels, bands, and time points.",P1
+sex,Participant sex,categorical,1 = Male; 2 = Female,Sex code for each participant.,1
+time_point,Measurement time point,categorical,1 = Tb; 2 = Ts; 3 = T5; 4 = T10; 5 = T15,"Repeated measurement occasion during the experiment: baseline before task (Tb), immediately after the cognitive task (Ts), after 5 minutes of gum chewing (T5), after 10 minutes of gum chewing (T10), and after 15 minutes of gum chewing (T15).",3
+channel,EEG channel,categorical,Fp1; Fp2; F3; F4; F7; F8,Frontal EEG channel from which the frequency-band value was derived.,F3
+band,EEG frequency band,categorical,theta = 4-8 Hz; alpha = 8-12 Hz; midbeta = 15-20 Hz; beta = 12-30 Hz; highbeta = 20-30 Hz; gamma = 30-50 Hz,"Frequency band used for EEG analysis. Relative power was analyzed for theta, alpha, beta, midbeta, highbeta, and gamma bands.",alpha
+metric,EEG power metric,categorical,relative,Power metric included in the released dataset. Relative power was calculated by dividing the absolute power of each frequency band by the total power across 4-50 Hz after frequency analysis using Welch's method with a 3-s Hamming window and 50% overlap.,relative
+value,EEG relative power value,numeric,Continuous value,"Observed relative EEG power value for the corresponding participant, channel, frequency band, and time point. These values were used in the manuscript analyses.",0.097793
