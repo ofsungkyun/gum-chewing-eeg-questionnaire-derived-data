@@ -70,3 +70,5 @@ The files in this repository contain de-identified derived data prepared for res
 
 ## Data availability note
 This repository includes de-identified derived data sufficient to reproduce the main analyses. Raw EEG data and the full dataset are not publicly available due to institutional restrictions and the sensitivity of human participant data.
+
+**Repository DOI:** https://doi.org/10.5281/zenodo.19464427
